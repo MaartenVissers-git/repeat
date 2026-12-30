@@ -1,0 +1,107 @@
+/*
+ * Design tokens. Components only read these variables; a new look or a brand variant is a change here.
+ * Direction: calm and minimal (warm paper, one deep green accent), with light game touches (streak, rings).
+ */
+:root {
+  color-scheme: light dark;
+
+  /* Colour: light */
+  --bg: #f7f5f0;
+  --surface: #ffffff;
+  --surface-2: #efece5;
+  --ink: #1d2125;
+  --ink-2: #565c63;
+  --ink-3: #82888f;
+  --line: #e3dfd6;
+  --accent: #2f6f62;
+  --accent-ink: #ffffff;
+  --accent-soft: #dcebe6;
+  --good: #2b7a4b;
+  --good-soft: #dff0e5;
+  --bad: #b0412c;
+  --bad-soft: #f7e2dc;
+  --flame: #d9822b;
+  --focus: #2f6f62;
+
+  /* Map */
+  --land: #e5e0d4;
+  --land-border: #fbfaf7;
+  --land-outline: #b9b2a3;
+  --level-1: #cfe3dc;
+  --level-2: #86bcad;
+  --highlight: #e0763a;
+
+  /* Spacing (4 px grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* Type */
+  --font: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --text-xs: 13px;
+  --text-sm: 15px;
+  --text-md: 17px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 30px;
+  --leading: 1.45;
+
+  /* Shape */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-full: 999px;
+  --shadow-1: 0 1px 2px rgb(0 0 0 / 0.04), 0 2px 8px rgb(0 0 0 / 0.04);
+  --shadow-2: 0 4px 24px rgb(0 0 0 / 0.1);
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 150ms;
+  --dur: 250ms;
+
+  /* Layout */
+  --content-max: 560px;
+  --tap: 48px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16181b;
+    --surface: #1f2226;
+    --surface-2: #2a2e33;
+    --ink: #ecedee;
+    --ink-2: #a9afb5;
+    --ink-3: #868c93;
+    --line: #33383e;
+    --accent: #6fc2ae;
+    --accent-ink: #0f1a17;
+    --accent-soft: #1f3a33;
+    --good: #5cc28a;
+    --good-soft: #1c3527;
+    --bad: #ec8470;
+    --bad-soft: #3d2420;
+    --flame: #f0a050;
+    --focus: #6fc2ae;
+
+    --land: #2c3137;
+    --land-border: #16181b;
+    --land-outline: #5a616a;
+    --level-1: #2c4a43;
+    --level-2: #4d8f7f;
+    --highlight: #f0955d;
+
+    --shadow-1: 0 1px 2px rgb(0 0 0 / 0.3);
+    --shadow-2: 0 4px 24px rgb(0 0 0 / 0.5);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur: 0ms;
+  }
+}

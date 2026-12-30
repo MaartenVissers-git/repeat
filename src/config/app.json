@@ -1,0 +1,11 @@
+{
+  "name": "Repeat",
+  "shortName": "Repeat",
+  "description": "Leer en onthoud wat je wil: gemeenten, rivieren, begrippen en meer.",
+  "id": "be.repeat.app",
+  "storagePrefix": "repeat",
+  "lang": "nl",
+  "themeColor": "#F7F5F0",
+  "themeColorDark": "#16181B",
+  "backgroundColor": "#F7F5F0"
+}

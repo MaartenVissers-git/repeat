@@ -1,0 +1,409 @@
+{
+ "source": "https://nl.wikipedia.org/wiki/Tabel_van_Belgische_gemeenten",
+ "retrieved": "2026-12-30",
+ "license": "CC BY-SA 4.0",
+ "rows": [
+  {
+   "naam": "Antwerpen",
+   "deelgemeenten": 10,
+   "inwoners2026": 565615,
+   "oppervlakteKm2": 208.22
+  },
+  {
+   "naam": "Mechelen",
+   "deelgemeenten": 6,
+   "inwoners2026": 90355,
+   "oppervlakteKm2": 65.79
+  },
+  {
+   "naam": "Turnhout",
+   "deelgemeenten": 1,
+   "inwoners2026": 48490,
+   "oppervlakteKm2": 56.71
+  },
+  {
+   "naam": "Heist-op-den-Berg",
+   "deelgemeenten": 6,
+   "inwoners2026": 44991,
+   "oppervlakteKm2": 86.67
+  },
+  {
+   "naam": "Geel",
+   "deelgemeenten": 1,
+   "inwoners2026": 42650,
+   "oppervlakteKm2": 110.2
+  },
+  {
+   "naam": "Mol",
+   "deelgemeenten": 1,
+   "inwoners2026": 38793,
+   "oppervlakteKm2": 114.55
+  },
+  {
+   "naam": "Lier",
+   "deelgemeenten": 2,
+   "inwoners2026": 38747,
+   "oppervlakteKm2": 49.85
+  },
+  {
+   "naam": "Brasschaat",
+   "deelgemeenten": 1,
+   "inwoners2026": 38529,
+   "oppervlakteKm2": 38.58
+  },
+  {
+   "naam": "Schoten",
+   "deelgemeenten": 1,
+   "inwoners2026": 34849,
+   "oppervlakteKm2": 29.51
+  },
+  {
+   "naam": "Brecht",
+   "deelgemeenten": 3,
+   "inwoners2026": 30755,
+   "oppervlakteKm2": 91.46
+  },
+  {
+   "naam": "Herentals",
+   "deelgemeenten": 3,
+   "inwoners2026": 29163,
+   "oppervlakteKm2": 47.95
+  },
+  {
+   "naam": "Willebroek",
+   "deelgemeenten": 4,
+   "inwoners2026": 28923,
+   "oppervlakteKm2": 27.37
+  },
+  {
+   "naam": "Kapellen",
+   "deelgemeenten": 1,
+   "inwoners2026": 28190,
+   "oppervlakteKm2": 37.22
+  },
+  {
+   "naam": "Puurs-Sint-Amands",
+   "deelgemeenten": 7,
+   "inwoners2026": 27389,
+   "oppervlakteKm2": 49.14
+  },
+  {
+   "naam": "Mortsel",
+   "deelgemeenten": 1,
+   "inwoners2026": 26961,
+   "oppervlakteKm2": 7.78
+  },
+  {
+   "naam": "Westerlo",
+   "deelgemeenten": 4,
+   "inwoners2026": 25723,
+   "oppervlakteKm2": 55.47
+  },
+  {
+   "naam": "Balen",
+   "deelgemeenten": 2,
+   "inwoners2026": 23916,
+   "oppervlakteKm2": 72.99
+  },
+  {
+   "naam": "Nijlen",
+   "deelgemeenten": 3,
+   "inwoners2026": 23881,
+   "oppervlakteKm2": 39.2
+  },
+  {
+   "naam": "Edegem",
+   "deelgemeenten": 1,
+   "inwoners2026": 23698,
+   "oppervlakteKm2": 8.72
+  },
+  {
+   "naam": "Zoersel",
+   "deelgemeenten": 2,
+   "inwoners2026": 23223,
+   "oppervlakteKm2": 38.68
+  },
+  {
+   "naam": "Hoogstraten",
+   "deelgemeenten": 5,
+   "inwoners2026": 22525,
+   "oppervlakteKm2": 105.39
+  },
+  {
+   "naam": "Bornem",
+   "deelgemeenten": 4,
+   "inwoners2026": 22333,
+   "oppervlakteKm2": 46.19
+  },
+  {
+   "naam": "Sint-Katelijne-Waver",
+   "deelgemeenten": 2,
+   "inwoners2026": 21937,
+   "oppervlakteKm2": 36.16
+  },
+  {
+   "naam": "Wuustwezel",
+   "deelgemeenten": 2,
+   "inwoners2026": 21902,
+   "oppervlakteKm2": 89.41
+  },
+  {
+   "naam": "Kontich",
+   "deelgemeenten": 2,
+   "inwoners2026": 21894,
+   "oppervlakteKm2": 23.8
+  },
+  {
+   "naam": "Schilde",
+   "deelgemeenten": 2,
+   "inwoners2026": 20476,
+   "oppervlakteKm2": 36.09
+  },
+  {
+   "naam": "Boom",
+   "deelgemeenten": 1,
+   "inwoners2026": 19963,
+   "oppervlakteKm2": 7.38
+  },
+  {
+   "naam": "Ranst",
+   "deelgemeenten": 4,
+   "inwoners2026": 19867,
+   "oppervlakteKm2": 43.67
+  },
+  {
+   "naam": "Kasterlee",
+   "deelgemeenten": 3,
+   "inwoners2026": 19835,
+   "oppervlakteKm2": 72.27
+  },
+  {
+   "naam": "Kalmthout",
+   "deelgemeenten": 1,
+   "inwoners2026": 19826,
+   "oppervlakteKm2": 59.41
+  },
+  {
+   "naam": "Essen",
+   "deelgemeenten": 1,
+   "inwoners2026": 19671,
+   "oppervlakteKm2": 47.57
+  },
+  {
+   "naam": "Putte",
+   "deelgemeenten": 2,
+   "inwoners2026": 19203,
+   "oppervlakteKm2": 35.16
+  },
+  {
+   "naam": "Stabroek",
+   "deelgemeenten": 2,
+   "inwoners2026": 19126,
+   "oppervlakteKm2": 21.42
+  },
+  {
+   "naam": "Beerse",
+   "deelgemeenten": 2,
+   "inwoners2026": 18780,
+   "oppervlakteKm2": 37.36
+  },
+  {
+   "naam": "Duffel",
+   "deelgemeenten": 1,
+   "inwoners2026": 18203,
+   "oppervlakteKm2": 22.6
+  },
+  {
+   "naam": "Lille",
+   "deelgemeenten": 4,
+   "inwoners2026": 17175,
+   "oppervlakteKm2": 59.62
+  },
+  {
+   "naam": "Laakdal",
+   "deelgemeenten": 4,
+   "inwoners2026": 17032,
+   "oppervlakteKm2": 42.43
+  },
+  {
+   "naam": "Malle",
+   "deelgemeenten": 2,
+   "inwoners2026": 16256,
+   "oppervlakteKm2": 51.9
+  },
+  {
+   "naam": "Ravels",
+   "deelgemeenten": 3,
+   "inwoners2026": 15953,
+   "oppervlakteKm2": 95.13
+  },
+  {
+   "naam": "Bonheiden",
+   "deelgemeenten": 2,
+   "inwoners2026": 15705,
+   "oppervlakteKm2": 29.19
+  },
+  {
+   "naam": "Rumst",
+   "deelgemeenten": 3,
+   "inwoners2026": 15569,
+   "oppervlakteKm2": 20.15
+  },
+  {
+   "naam": "Oud-Turnhout",
+   "deelgemeenten": 1,
+   "inwoners2026": 15211,
+   "oppervlakteKm2": 39.17
+  },
+  {
+   "naam": "Aartselaar",
+   "deelgemeenten": 1,
+   "inwoners2026": 15085,
+   "oppervlakteKm2": 11.02
+  },
+  {
+   "naam": "Herselt",
+   "deelgemeenten": 2,
+   "inwoners2026": 14777,
+   "oppervlakteKm2": 52.37
+  },
+  {
+   "naam": "Boechout",
+   "deelgemeenten": 2,
+   "inwoners2026": 14106,
+   "oppervlakteKm2": 20.71
+  },
+  {
+   "naam": "Wommelgem",
+   "deelgemeenten": 1,
+   "inwoners2026": 13642,
+   "oppervlakteKm2": 12.99
+  },
+  {
+   "naam": "Zandhoven",
+   "deelgemeenten": 5,
+   "inwoners2026": 13529,
+   "oppervlakteKm2": 40.1
+  },
+  {
+   "naam": "Arendonk",
+   "deelgemeenten": 1,
+   "inwoners2026": 13426,
+   "oppervlakteKm2": 55.15
+  },
+  {
+   "naam": "Olen",
+   "deelgemeenten": 1,
+   "inwoners2026": 12945,
+   "oppervlakteKm2": 23.12
+  },
+  {
+   "naam": "Rijkevorsel",
+   "deelgemeenten": 1,
+   "inwoners2026": 12552,
+   "oppervlakteKm2": 46.84
+  },
+  {
+   "naam": "Hemiksem",
+   "deelgemeenten": 1,
+   "inwoners2026": 12466,
+   "oppervlakteKm2": 5.48
+  },
+  {
+   "naam": "Berlaar",
+   "deelgemeenten": 2,
+   "inwoners2026": 12151,
+   "oppervlakteKm2": 24.53
+  },
+  {
+   "naam": "Retie",
+   "deelgemeenten": 1,
+   "inwoners2026": 12076,
+   "oppervlakteKm2": 48.5
+  },
+  {
+   "naam": "Vosselaar",
+   "deelgemeenten": 1,
+   "inwoners2026": 11933,
+   "oppervlakteKm2": 11.83
+  },
+  {
+   "naam": "Grobbendonk",
+   "deelgemeenten": 2,
+   "inwoners2026": 11608,
+   "oppervlakteKm2": 28.37
+  },
+  {
+   "naam": "Niel",
+   "deelgemeenten": 1,
+   "inwoners2026": 11059,
+   "oppervlakteKm2": 5.35
+  },
+  {
+   "naam": "Wijnegem",
+   "deelgemeenten": 1,
+   "inwoners2026": 10703,
+   "oppervlakteKm2": 7.88
+  },
+  {
+   "naam": "Hulshout",
+   "deelgemeenten": 3,
+   "inwoners2026": 10652,
+   "oppervlakteKm2": 17.38
+  },
+  {
+   "naam": "Meerhout",
+   "deelgemeenten": 1,
+   "inwoners2026": 10365,
+   "oppervlakteKm2": 36.54
+  },
+  {
+   "naam": "Dessel",
+   "deelgemeenten": 1,
+   "inwoners2026": 10191,
+   "oppervlakteKm2": 27.45
+  },
+  {
+   "naam": "Herenthout",
+   "deelgemeenten": 1,
+   "inwoners2026": 9464,
+   "oppervlakteKm2": 23.61
+  },
+  {
+   "naam": "Merksplas",
+   "deelgemeenten": 1,
+   "inwoners2026": 8974,
+   "oppervlakteKm2": 44.61
+  },
+  {
+   "naam": "Schelle",
+   "deelgemeenten": 1,
+   "inwoners2026": 8777,
+   "oppervlakteKm2": 7.83
+  },
+  {
+   "naam": "Lint",
+   "deelgemeenten": 1,
+   "inwoners2026": 8568,
+   "oppervlakteKm2": 5.65
+  },
+  {
+   "naam": "Hove",
+   "deelgemeenten": 1,
+   "inwoners2026": 8400,
+   "oppervlakteKm2": 6.02
+  },
+  {
+   "naam": "Vorselaar",
+   "deelgemeenten": 1,
+   "inwoners2026": 8056,
+   "oppervlakteKm2": 27.62
+  },
+  {
+   "naam": "Baarle-Hertog",
+   "deelgemeenten": 1,
+   "inwoners2026": 3103,
+   "oppervlakteKm2": 7.41
+  }
+ ]
+}

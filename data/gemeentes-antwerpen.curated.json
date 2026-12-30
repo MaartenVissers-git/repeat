@@ -1,0 +1,134 @@
+{
+  "$comment": "Hand-curated per gemeente, keyed by NIS code. Deelgemeenten (Antwerpen: districten) are checked against the counts in raw/wikipedia-tabel-belgische-gemeenten-antwerpen.json by the build script. Facts are written by hand: correct them here and run `pnpm content`.",
+  "gemeenten": {
+    "11001": { "deelgemeenten": ["Aartselaar"], "fact": "Hier ligt kasteel Cleydael, met een golfterrein eromheen." },
+    "11002": {
+      "deelgemeenten": [
+        "Antwerpen",
+        "Berchem",
+        "Berendrecht-Zandvliet-Lillo",
+        "Borgerhout",
+        "Borsbeek",
+        "Deurne",
+        "Ekeren",
+        "Hoboken",
+        "Merksem",
+        "Wilrijk"
+      ],
+      "fact": "Grootste stad van Vlaanderen, met de op één na grootste haven van Europa."
+    },
+    "11004": { "deelgemeenten": ["Boechout", "Vremde"], "fact": "Ligt op de route Antwerpen–Lier, net ten oosten van Mortsel." },
+    "11005": { "deelgemeenten": ["Boom"], "fact": "Het festival Tomorrowland vindt hier plaats, in recreatiedomein De Schorre." },
+    "11008": { "deelgemeenten": ["Brasschaat"], "fact": "Bekend om het Peerdsbos, het gemeentepark en de militaire basis." },
+    "11009": {
+      "deelgemeenten": ["Brecht", "Sint-Job-in-'t-Goor", "Sint-Lenaarts"],
+      "fact": "Hier ligt station Noorderkempen, aan de hogesnelheidslijn naar Nederland."
+    },
+    "11013": { "deelgemeenten": ["Edegem"], "fact": "Hier staat het Universitair Ziekenhuis Antwerpen (UZA)." },
+    "11016": { "deelgemeenten": ["Essen"], "fact": "Grensgemeente met Nederland, met het Karrenmuseum." },
+    "11018": { "deelgemeenten": ["Hemiksem"], "fact": "Hier staat de Sint-Bernardusabdij, aan de Schelde." },
+    "11021": { "deelgemeenten": ["Hove"], "fact": "Kleine, groene woongemeente tussen Edegem, Mortsel en Lint." },
+    "11022": { "deelgemeenten": ["Kalmthout"], "fact": "Bekend om de Kalmthoutse Heide en het Arboretum Kalmthout." },
+    "11023": { "deelgemeenten": ["Kapellen"], "fact": "Het dorp Putte ligt hier half in België, half in Nederland." },
+    "11024": { "deelgemeenten": ["Kontich", "Waarloos"], "fact": "Ligt langs de E19, tussen Antwerpen en Mechelen." },
+    "11025": { "deelgemeenten": ["Lint"], "fact": "Een van de kleinste gemeenten van de provincie, tussen Kontich en Lier." },
+    "11029": { "deelgemeenten": ["Mortsel"], "fact": "Thuisbasis van Agfa-Gevaert; in 1943 zwaar getroffen door een bombardement." },
+    "11030": { "deelgemeenten": ["Niel"], "fact": "Kleinste gemeente van de provincie, aan de Rupel, bekend om zijn steenbakkerijen." },
+    "11035": {
+      "deelgemeenten": ["Ranst", "Broechem", "Emblem", "Oelegem"],
+      "fact": "In Oelegem liggen het Vrieselhof en het fort van Oelegem."
+    },
+    "11037": { "deelgemeenten": ["Rumst", "Reet", "Terhagen"], "fact": "Hier vloeien de Nete en de Dijle samen tot de Rupel." },
+    "11038": { "deelgemeenten": ["Schelle"], "fact": "Hier mondt de Rupel uit in de Schelde." },
+    "11039": { "deelgemeenten": ["Schilde", "'s-Gravenwezel"], "fact": "Bosrijke villagemeente ten oosten van Antwerpen." },
+    "11040": { "deelgemeenten": ["Schoten"], "fact": "Hier ligt het kasteeldomein Vordenstein." },
+    "11044": { "deelgemeenten": ["Stabroek", "Hoevenen"], "fact": "Polderdorp aan de rand van de Antwerpse haven." },
+    "11050": { "deelgemeenten": ["Wijnegem"], "fact": "Bekend om Wijnegem Shopping Center, een van de grootste winkelcentra van België." },
+    "11052": { "deelgemeenten": ["Wommelgem"], "fact": "Ligt net ten oosten van Antwerpen, tussen Wijnegem en Ranst." },
+    "11053": {
+      "deelgemeenten": ["Wuustwezel", "Loenhout"],
+      "fact": "In Loenhout wordt elk jaar de Azencross gereden, een bekende veldrit."
+    },
+    "11054": {
+      "deelgemeenten": ["Zandhoven", "Massenhoven", "Pulderbos", "Pulle", "Viersel"],
+      "fact": "Landelijke gemeente aan de E313, tussen Antwerpen en Herentals."
+    },
+    "11055": { "deelgemeenten": ["Zoersel", "Halle"], "fact": "Bosrijke gemeente met het Zoerselbos." },
+    "11057": { "deelgemeenten": ["Westmalle", "Oostmalle"], "fact": "De monniken van de abdij van Westmalle brouwen hier trappist." },
+    "12002": { "deelgemeenten": ["Berlaar", "Gestel"], "fact": "Ligt aan de Grote Nete, tussen Lier en Heist-op-den-Berg." },
+    "12005": { "deelgemeenten": ["Bonheiden", "Rijmenam"], "fact": "Hier staat het Imeldaziekenhuis." },
+    "12007": {
+      "deelgemeenten": ["Bornem", "Hingene", "Mariekerke", "Weert"],
+      "fact": "Bekend om het kasteel van Bornem en de Oude Schelde in Weert."
+    },
+    "12009": { "deelgemeenten": ["Duffel"], "fact": "De duffelse jas (duffel coat) is genoemd naar de wollen stof uit Duffel." },
+    "12014": {
+      "deelgemeenten": ["Heist-op-den-Berg", "Booischot", "Hallaar", "Itegem", "Schriek", "Wiekevorst"],
+      "fact": "Grootste gemeente van het arrondissement Mechelen."
+    },
+    "12021": { "deelgemeenten": ["Lier", "Koningshooikt"], "fact": "Bekend om de Zimmertoren en de Lierse vlaaikes." },
+    "12025": {
+      "deelgemeenten": ["Mechelen", "Heffen", "Hombeek", "Leest", "Muizen", "Walem"],
+      "fact": "Ooit hoofdstad van de Nederlanden; bekend om de Sint-Romboutstoren."
+    },
+    "12026": { "deelgemeenten": ["Nijlen", "Bevel", "Kessel"], "fact": "Vroeger een centrum van de Kempense diamantslijperij." },
+    "12029": { "deelgemeenten": ["Putte", "Beerzel"], "fact": "Niet te verwarren met het grensdorp Putte in Kapellen." },
+    "12035": {
+      "deelgemeenten": ["Sint-Katelijne-Waver", "Onze-Lieve-Vrouw-Waver"],
+      "fact": "Groentestreek met glastuinbouw en de Mechelse Veilingen."
+    },
+    "12040": {
+      "deelgemeenten": ["Willebroek", "Blaasveld", "Heindonk", "Tisselt"],
+      "fact": "Ligt aan het zeekanaal Brussel–Schelde, de oude Vaart van Willebroek."
+    },
+    "12041": {
+      "deelgemeenten": ["Puurs", "Breendonk", "Liezele", "Lippelo", "Oppuurs", "Ruisbroek", "Sint-Amands"],
+      "fact": "Hier ligt het Fort van Breendonk; dichter Emile Verhaeren werd geboren in Sint-Amands."
+    },
+    "13001": { "deelgemeenten": ["Arendonk"], "fact": "Kempische grensgemeente met Nederland." },
+    "13002": { "deelgemeenten": ["Baarle-Hertog"], "fact": "Bestaat uit enclaves midden in Nederland, verweven met Baarle-Nassau." },
+    "13003": { "deelgemeenten": ["Balen", "Olmen"], "fact": "In Olmen ligt de dierentuin Olmense Zoo." },
+    "13004": { "deelgemeenten": ["Beerse", "Vlimmeren"], "fact": "Thuisbasis van het farmabedrijf Janssen Pharmaceutica." },
+    "13006": { "deelgemeenten": ["Dessel"], "fact": "Hier vindt het metalfestival Graspop Metal Meeting plaats." },
+    "13008": {
+      "deelgemeenten": ["Geel"],
+      "fact": "Bekend om de eeuwenoude gezinsverpleging: psychiatrische patiënten wonen bij gastgezinnen."
+    },
+    "13010": { "deelgemeenten": ["Grobbendonk", "Bouwel"], "fact": "Ligt aan het Albertkanaal en de Kleine Nete." },
+    "13011": {
+      "deelgemeenten": ["Herentals", "Morkhoven", "Noorderwijk"],
+      "fact": "Stad van wielrenner Rik Van Looy, de 'Keizer van Herentals'."
+    },
+    "13012": { "deelgemeenten": ["Herenthout"], "fact": "Bekend om zijn grote carnavalsstoet." },
+    "13013": { "deelgemeenten": ["Herselt", "Ramsel"], "fact": "Grenst in het zuiden aan Vlaams-Brabant." },
+    "13014": {
+      "deelgemeenten": ["Hoogstraten", "Meer", "Meerle", "Minderhout", "Wortel"],
+      "fact": "Bekend om de hoge toren van de Sint-Catharinakerk en om aardbeien."
+    },
+    "13016": { "deelgemeenten": ["Hulshout", "Houtvenne", "Westmeerbeek"], "fact": "Kleine gemeente aan de Grote Nete." },
+    "13017": { "deelgemeenten": ["Kasterlee", "Lichtaart", "Tielen"], "fact": "Bekend om de Kabouterberg en de Hoge Mouw." },
+    "13019": {
+      "deelgemeenten": ["Lille", "Gierle", "Poederlee", "Wechelderzande"],
+      "fact": "Niet te verwarren met de Franse stad Lille (Rijsel)."
+    },
+    "13021": { "deelgemeenten": ["Meerhout"], "fact": "Kempische gemeente aan de Grote Nete, tussen Geel, Mol en Balen." },
+    "13023": { "deelgemeenten": ["Merksplas"], "fact": "Bekend om de Kolonie van Weldadigheid, werelderfgoed van UNESCO." },
+    "13025": { "deelgemeenten": ["Mol"], "fact": "Hier staat het nucleaire onderzoekscentrum SCK CEN; bekend om de Molse meren." },
+    "13029": { "deelgemeenten": ["Olen"], "fact": "Hier heeft materialengroep Umicore een grote vestiging." },
+    "13031": { "deelgemeenten": ["Oud-Turnhout"], "fact": "Hier ligt het natuurgebied De Liereman." },
+    "13035": { "deelgemeenten": ["Ravels", "Poppel", "Weelde"], "fact": "In Weelde ligt een militaire vliegbasis." },
+    "13036": { "deelgemeenten": ["Retie"], "fact": "Hier ligt het Prinsenpark, een groot bosdomein." },
+    "13037": { "deelgemeenten": ["Rijkevorsel"], "fact": "Landelijke gemeente tussen Hoogstraten, Merksplas en Malle." },
+    "13040": { "deelgemeenten": ["Turnhout"], "fact": "Hoofdstad van de Kempen en stad van de speelkaarten (Cartamundi)." },
+    "13044": { "deelgemeenten": ["Vorselaar"], "fact": "Kleine Kempische gemeente met een waterkasteel." },
+    "13046": { "deelgemeenten": ["Vosselaar"], "fact": "Kleine gemeente tegen Turnhout aan, tussen Beerse en Lille." },
+    "13049": {
+      "deelgemeenten": ["Westerlo", "Oevel", "Tongerlo", "Zoerle-Parwijs"],
+      "fact": "In de abdij van Tongerlo hangt een vroege kopie van Leonardo da Vinci's Laatste Avondmaal."
+    },
+    "13053": {
+      "deelgemeenten": ["Eindhout", "Varendonk", "Veerle", "Vorst"],
+      "fact": "Ontstaan uit vier dorpen; grenst aan de provincie Limburg."
+    }
+  }
+}
