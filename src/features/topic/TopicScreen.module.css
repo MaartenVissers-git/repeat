@@ -13,21 +13,6 @@
   display: flex;
 }
 
-.legend {
-  display: flex;
-  justify-content: center;
-  gap: var(--space-4);
-  padding-top: var(--space-2);
-  font-size: var(--text-xs);
-  color: var(--ink-2);
-}
-
-.legend span {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-}
-
 .dot {
   width: 10px;
   height: 10px;
@@ -62,6 +47,9 @@
 }
 
 .stat span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   font-size: var(--text-xs);
   color: var(--ink-2);
 }

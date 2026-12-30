@@ -64,7 +64,7 @@ export function QuestionView({ pack, question, answer, onAnswer, onContinue, ret
       </div>
 
       {showMap && pack.map && (
-        <div className={s.mapArea} style={{ aspectRatio: `${pack.map.width} / ${pack.map.height}` }}>
+        <div className={s.mapArea} style={{ '--map-ratio': pack.map.height / pack.map.width } as React.CSSProperties}>
           <MapView
             map={pack.map}
             items={pack.items}
@@ -104,7 +104,6 @@ export function QuestionView({ pack, question, answer, onAnswer, onContinue, ret
             {t('session.dontKnow')}
           </Button>
         )}
-        {answer && question.type === 'choice' && <AnsweredOptions question={question} answer={answer} />}
       </div>
     </div>
   )
@@ -164,7 +163,10 @@ function Feedback({
   children: React.ReactNode
 }) {
   const { t } = useTranslation()
-  const answerText = question.type === 'choice' ? (question.options.find((o) => o.id === question.correctId)?.label ?? name) : name
+  const option = question.type === 'choice' ? question.options.find((o) => o.id === question.correctId)?.label : undefined
+  // "Het is arrondissement Antwerpen", not "Het is Antwerpen": the gemeente may have the same name.
+  const answerText =
+    question.type === 'choice' && question.prompt.kind === 'attribute' ? `${question.prompt.attributeLabel} ${option}` : (option ?? name)
   return (
     <div className={`${s.feedback} ${correct ? s.good : s.bad}`} role="status" aria-live="polite">
       <div className={s.verdict}>
@@ -180,18 +182,5 @@ function Feedback({
         {t('session.continue')}
       </Button>
     </div>
-  )
-}
-
-/** After answering, the options stay visible (small) with the right one marked. */
-function AnsweredOptions({ question, answer }: { question: Extract<Question, { type: 'choice' }>; answer: Answer }) {
-  return (
-    <ul className={s.answered} aria-hidden="true">
-      {question.options.map((o) => (
-        <li key={o.id} className={o.id === question.correctId ? s.isRight : o.id === answer.id ? s.isWrong : ''}>
-          {o.label}
-        </li>
-      ))}
-    </ul>
   )
 }

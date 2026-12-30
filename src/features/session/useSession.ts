@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { CardRef } from '../../domain/cards'
 import type { Pack } from '../../domain/pack'
-import { today } from '../../domain/progress'
+import { newAllowedToday } from '../../domain/progress'
 import { buildQuestion, isCorrect, type Question } from '../../domain/questions'
 import { insertRetry, planPractice, planReviewSession, type Step } from '../../domain/session'
 import { gradeFromAnswer } from '../../domain/srs'
@@ -31,7 +31,7 @@ function plan(mode: SessionMode, pack: Pack, cards: CardRef[], extra: boolean): 
   const now = new Date()
   switch (mode) {
     case 'review': {
-      const newAllowed = extra ? EXTRA_NEW : Math.max(0, newPerDay - today(progress, now).newCards)
+      const newAllowed = extra ? EXTRA_NEW : newAllowedToday(progress, newPerDay, now)
       return planReviewSession(cards, progress, now, { sessionSize, newAllowed })
     }
     case 'mapQuiz':

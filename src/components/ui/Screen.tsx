@@ -17,7 +17,7 @@ export function Screen({
   fill?: boolean
 }) {
   return (
-    <div className={s.screen}>
+    <div className={fill ? `${s.screen} ${s.screenFill}` : s.screen}>
       <header className={s.header}>
         <div className={s.side}>{start}</div>
         <h1 className={s.title}>{title}</h1>

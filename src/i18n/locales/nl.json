@@ -10,7 +10,10 @@
     "generic": "Dit onderdeel kon niet geladen worden. Probeer het opnieuw.",
     "timeout": "Laden duurde te lang (stap: {{step}}). Controleer je verbinding en probeer opnieuw.",
     "crash": "De app liep vast. Je voortgang is bewaard. Herlaad om verder te gaan.",
-    "reload": "Herladen"
+    "reload": "Herladen",
+    "notFoundTitle": "Onderwerp niet gevonden",
+    "notFoundBody": "Dit onderwerp bestaat niet (meer). Kies er een op het startscherm.",
+    "toHome": "Naar start"
   },
   "categories": {
     "aardrijkskunde": "Aardrijkskunde"
@@ -18,28 +21,21 @@
   "home": {
     "todayTitle": "Vandaag",
     "todayDone": "Goed bezig vandaag",
-    "streak_one": "{{count}} dag op rij",
-    "streak_other": "{{count}} dagen op rij",
-    "noStreak": "Start je reeks",
     "streakLabel_one": "Reeks: {{count}} dag",
     "streakLabel_other": "Reeks: {{count}} dagen",
-    "answersToday_one": "{{count}} antwoord",
-    "answersToday_other": "{{count}} antwoorden",
     "goalLabel": "{{done}} van {{goal}} antwoorden vandaag",
     "topics": "Onderwerpen",
-    "due_one": "{{count}} te herhalen",
-    "due_other": "{{count}} te herhalen",
-    "packProgress": "{{learned}} van {{total}} kaartjes gekend",
-    "moreSoon": "Meer onderwerpen volgen: rivieren, autosnelwegen, gebergtes…"
+    "packProgress": "{{known}} van {{total}} {{noun}} gekend",
+    "moreSoon": "Meer onderwerpen volgen: rivieren, autosnelwegen, gebergtes…",
+    "keepStreak_one": "Hou je reeks van {{count}} dag vast",
+    "keepStreak_other": "Hou je reeks van {{count}} dagen vast",
+    "goalBody": "Je dagdoel: {{goal}} antwoorden.",
+    "doneBody": "Je reeks is veilig. Morgen staat er weer iets klaar."
   },
   "topic": {
     "itemCount": "{{count}} {{noun}}",
     "learnedLabel": "Gekend",
     "mapLabel": "Kaart van {{title}}, gekleurd volgens wat je al kent",
-    "legendNew": "Nieuw",
-    "legendLearning": "Bezig",
-    "legendKnown": "Gekend",
-    "statLearned": "gekend",
     "statLearning": "bezig",
     "statNew": "nieuw",
     "review": "Herhalen · {{count}}",
@@ -52,7 +48,9 @@
     "quickQuiz": "Snelle quiz",
     "explore": "Verken alle {{noun}}",
     "whatYouLearn": "Wat je leert",
-    "about": "Over dit onderwerp"
+    "about": "Over dit onderwerp",
+    "statKnown": "gekend",
+    "reviewAndNew": "Herhalen · {{count}} + {{fresh}} nieuwe"
   },
   "kinds": {
     "mapToName": "Een {{noun}} herkennen op de kaart",
@@ -64,8 +62,8 @@
   "session": {
     "close": "Sessie sluiten",
     "progress": "Voortgang van de sessie",
-    "nothingTitle": "Niets te doen",
-    "nothingBody": "Er staat nu niets klaar. Kom later terug, of kies een quiz om te oefenen.",
+    "nothingTitle": "Alles gedaan voor nu",
+    "nothingBody": "Er staat niets meer klaar om te herhalen. Oefen vrij met een quiz, of kom morgen terug.",
     "newTag": "Nieuw",
     "retryTag": "Nog eens",
     "gotIt": "Begrepen",
@@ -88,12 +86,13 @@
     "great": "Knap gedaan!",
     "good": "Goed bezig",
     "keepGoing": "Elke herhaling telt",
-    "counts": "{{correct}} van {{total}} antwoorden juist",
+    "counts": "{{correct}} van {{total}} meteen juist",
     "streak_one": "{{count}} dag op rij",
     "streak_other": "{{count}} dagen op rij",
     "missed": "Nog even oefenen:",
     "again": "Nog een ronde",
-    "done": "Klaar"
+    "done": "Klaar",
+    "missedMap": "Kaart met de gemeenten die je miste"
   },
   "facts": {
     "inhabitants": "Inwoners",
@@ -111,7 +110,8 @@
     "searchPlaceholder": "Zoek een gemeente of deelgemeente",
     "noResults": "Niets gevonden",
     "noResultsBody": "Geen gemeente of deelgemeente met “{{query}}”.",
-    "group": "{{label}} {{value}} · {{count}}"
+    "group": "{{label}} {{value}} · {{count}}",
+    "clearSearch": "Wis zoekopdracht"
   },
   "map": {
     "zoomIn": "Inzoomen",

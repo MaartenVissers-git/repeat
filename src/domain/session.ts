@@ -21,6 +21,18 @@ export const INTRO_GAP = 2
  * New items get an introduction step, and their first question follows a little later.
  */
 export function planReviewSession(cards: readonly CardRef[], progress: Progress, now: Date, opts: ReviewPlanOptions): Step[] {
+  const { due, fresh } = pickReviewCards(cards, progress, now, opts)
+  const introduced = new Set(progress.introduced[cards[0]?.packId ?? ''] ?? [])
+  return withIntros([...due, ...fresh], introduced)
+}
+
+/** What the next review session would hold, without building it: for buttons like "Herhalen · 12". */
+export function previewReviewSession(cards: readonly CardRef[], progress: Progress, now: Date, opts: ReviewPlanOptions) {
+  const { due, fresh } = pickReviewCards(cards, progress, now, opts)
+  return { due: due.length, fresh: fresh.length }
+}
+
+function pickReviewCards(cards: readonly CardRef[], progress: Progress, now: Date, opts: ReviewPlanOptions) {
   const due = cards
     .filter((c) => {
       const s = progress.cards[c.id]
@@ -30,9 +42,7 @@ export function planReviewSession(cards: readonly CardRef[], progress: Progress,
     .slice(0, opts.sessionSize)
   const room = Math.max(0, Math.min(opts.newAllowed, opts.sessionSize - due.length))
   const fresh = cards.filter((c) => !progress.cards[c.id]).slice(0, room)
-
-  const introduced = new Set(progress.introduced[cards[0]?.packId ?? ''] ?? [])
-  return withIntros([...due, ...fresh], introduced)
+  return { due, fresh }
 }
 
 function withIntros(cards: readonly CardRef[], alreadyIntroduced: ReadonlySet<string>): Step[] {
@@ -79,4 +89,23 @@ export function insertRetry(steps: readonly Step[], currentIndex: number, card: 
   if (retries >= MAX_RETRIES_PER_CARD) return [...steps]
   const at = Math.min(steps.length, currentIndex + 1 + RETRY_GAP)
   return [...steps.slice(0, at), { type: 'question', card, retry: true }, ...steps.slice(at)]
+}
+
+export interface SessionSummary {
+  /** Cards asked, each counted once. */
+  asked: number
+  /** Right the first time. */
+  correct: number
+  score: number
+  /** Items with at least one wrong answer, in the order they were missed. */
+  missedItems: string[]
+}
+
+/** Scores a session on first tries only: a retry that went right doesn't hide the first miss. */
+export function summarize(results: readonly { card: CardRef; correct: boolean }[]): SessionSummary {
+  const firstTry = new Map<string, boolean>()
+  for (const r of results) if (!firstTry.has(r.card.id)) firstTry.set(r.card.id, r.correct)
+  const correct = [...firstTry.values()].filter(Boolean).length
+  const missedItems = [...new Set(results.filter((r) => !r.correct).map((r) => r.card.itemId))]
+  return { asked: firstTry.size, correct, score: firstTry.size ? correct / firstTry.size : 0, missedItems }
 }

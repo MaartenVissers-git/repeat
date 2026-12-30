@@ -34,6 +34,7 @@ const MAX_ZOOM = 10
 const TAP_SLOP_PX = 8
 const TAP_RADIUS_PX = 14
 const LABEL_PX = 12
+const MIN_CONTROLS_HEIGHT = 170
 
 export function MapView({ map, items, tone, ring, labels = 'none', onTap, focus, interactive = true, ariaLabel }: MapViewProps) {
   const { t } = useTranslation()
@@ -222,7 +223,8 @@ export function MapView({ map, items, tone, ring, labels = 'none', onTap, focus,
           </g>
         </svg>
       </div>
-      {interactive && (
+      {/* On a map squeezed small (answer shown on a small phone) the buttons would cover it. */}
+      {interactive && size.h >= MIN_CONTROLS_HEIGHT && (
         <div className={s.controls}>
           <button type="button" className={s.control} onClick={() => zoomButton(0.6)} aria-label={t('map.zoomIn')}>
             <Icon name="plus" size={20} />

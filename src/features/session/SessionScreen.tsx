@@ -18,7 +18,9 @@ export function SessionScreen({ mode }: { mode: SessionMode }) {
   const state = usePack(packId)
   const location = useLocation()
   const { t } = useTranslation()
-  if (state.status === 'ready') return <Session key={location.key} mode={mode} pack={state.pack} />
+  // A new session for every visit, and a different one per mode: back/forward between two
+  // quizzes must not show the other quiz's state.
+  if (state.status === 'ready') return <Session key={`${mode}:${location.key}`} mode={mode} pack={state.pack} />
   return (
     <Screen start={<IconLink to={`/onderwerp/${packId}`} icon="close" label={t('session.close')} />}>
       {state.status === 'loading' ? <Loading /> : <ErrorState error={state.error} onRetry={state.retry} />}
@@ -60,9 +62,19 @@ function Session({ mode, pack }: { mode: SessionMode; pack: Pack }) {
           title={t('session.nothingTitle')}
           body={t('session.nothingBody')}
           action={
-            <ButtonLink to={back} variant="secondary">
-              {t('common.back')}
-            </ButtonLink>
+            <div className={s.emptyActions}>
+              {pack.map && (
+                <ButtonLink to={`${back}/kaartquiz`} icon="tap">
+                  {t('topic.mapQuiz')}
+                </ButtonLink>
+              )}
+              <ButtonLink to={`${back}/quiz`} variant="secondary" icon="quiz">
+                {t('topic.quickQuiz')}
+              </ButtonLink>
+              <ButtonLink to={back} variant="ghost">
+                {t('common.back')}
+              </ButtonLink>
+            </div>
           }
         />
       </Screen>

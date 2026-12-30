@@ -52,6 +52,11 @@ export function today(progress: Progress, now: Date): DayStats {
   return progress.days[dayKey(now)] ?? emptyDay()
 }
 
+/** New cards still allowed today under the daily limit. */
+export function newAllowedToday(progress: Progress, newPerDay: number, now: Date): number {
+  return Math.max(0, newPerDay - today(progress, now).newCards)
+}
+
 function updateDay(progress: Progress, now: Date, fn: (d: DayStats) => DayStats): Progress {
   const key = dayKey(now)
   return { ...progress, days: { ...progress.days, [key]: fn(progress.days[key] ?? emptyDay()) } }
@@ -116,20 +121,41 @@ export function packStats(cards: readonly CardRef[], progress: Progress, now: Da
   return stats
 }
 
-/** 0 = not started, 1 = being learned, 2 = all its cards learned. Used to colour the map. */
+/**
+ * How well an item is known, for the progress map and the counts next to it:
+ * 0 = not started; 1 = being learned (something you met about it is still fresh);
+ * 2 = known (everything you have met about it is in long-term review).
+ * Question kinds you haven't met yet don't hold an item back, so progress shows as you go.
+ */
 export type ItemLevel = 0 | 1 | 2
 
 export function itemLevels(cards: readonly CardRef[], progress: Progress): Map<string, ItemLevel> {
-  const byItem = new Map<string, { seen: number; learned: number; total: number }>()
+  const byItem = new Map<string, { seen: number; learned: number }>()
   for (const c of cards) {
-    const e = byItem.get(c.itemId) ?? { seen: 0, learned: 0, total: 0 }
+    const e = byItem.get(c.itemId) ?? { seen: 0, learned: 0 }
     const s = progress.cards[c.id]
-    e.total++
     if (s) e.seen++
     if (isLearned(s)) e.learned++
     byItem.set(c.itemId, e)
   }
   const levels = new Map<string, ItemLevel>()
-  for (const [id, e] of byItem) levels.set(id, e.learned === e.total ? 2 : e.seen > 0 ? 1 : 0)
+  for (const [id, e] of byItem) levels.set(id, e.seen === 0 ? 0 : e.learned === e.seen ? 2 : 1)
   return levels
+}
+
+export interface ItemCounts {
+  known: number
+  learning: number
+  fresh: number
+}
+
+/** Counts per level, so the numbers always match the colours on the map. */
+export function itemCounts(levels: ReadonlyMap<string, ItemLevel>): ItemCounts {
+  const counts: ItemCounts = { known: 0, learning: 0, fresh: 0 }
+  for (const level of levels.values()) {
+    if (level === 2) counts.known++
+    else if (level === 1) counts.learning++
+    else counts.fresh++
+  }
+  return counts
 }

@@ -14,8 +14,9 @@
   gap: var(--space-3);
 }
 
+/* With a map, the map takes the free space; without one, the question does (.promptOnly). */
 .prompt {
-  flex: 1;
+  flex: 0 1 auto;
   justify-content: center;
   display: flex;
   flex-direction: column;
@@ -27,6 +28,7 @@
 
 /* No map: the question gets the room, a little above the middle. */
 .promptOnly {
+  flex: 1;
   padding-bottom: var(--space-6);
 }
 
@@ -70,9 +72,10 @@
 }
 
 .mapArea {
-  flex: 0 1 auto;
-  min-height: 160px;
-  max-height: 100%;
+  flex: 1 1 0;
+  min-height: 112px;
+  /* Never taller than the map itself at full width. */
+  max-height: calc((min(100vw, var(--content-max)) - 2 * var(--space-4)) * var(--map-ratio, 0.75));
   display: flex;
   border-radius: var(--radius-lg);
   background: var(--surface);
@@ -81,7 +84,8 @@
 }
 
 .bottom {
-  margin-top: auto;
+  flex: none;
+  min-height: 0;
   display: flex;
   flex-direction: column;
   gap: var(--space-3);
@@ -94,8 +98,9 @@
   gap: var(--space-2);
 }
 
+/* Three short options (arrondissementen) fit on one row. */
 .three {
-  grid-template-columns: 1fr;
+  grid-template-columns: repeat(3, 1fr);
 }
 
 .option {
@@ -185,28 +190,6 @@
   font-weight: 700;
 }
 
-.answered {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: var(--space-2);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  font-size: var(--text-xs);
-  color: var(--ink-3);
-}
-
-.isRight {
-  color: var(--good);
-  font-weight: 700;
-}
-
-.isWrong {
-  color: var(--bad);
-  text-decoration: line-through;
-}
-
 .facts {
   display: grid;
   gap: var(--space-2);
@@ -216,7 +199,7 @@
 
 .facts div {
   display: grid;
-  grid-template-columns: 9.5em 1fr;
+  grid-template-columns: 8em 1fr;
   gap: var(--space-2);
 }
 
@@ -238,7 +221,7 @@
 }
 
 .compact div {
-  grid-template-columns: 8.5em 1fr;
+  grid-template-columns: 7.5em 1fr;
 }
 
 .summary {
@@ -247,12 +230,12 @@
   flex-direction: column;
   align-items: center;
   gap: var(--space-3);
-  padding-top: var(--space-6);
+  padding-top: var(--space-3);
   text-align: center;
 }
 
 .score {
-  font-size: var(--text-2xl);
+  font-size: var(--text-xl);
   font-weight: 750;
 }
 
@@ -284,13 +267,36 @@
 }
 
 .missed {
-  max-width: 36ch;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  width: 100%;
+  max-width: 40ch;
+}
+
+.missedMap {
+  display: flex;
+  height: 190px;
+  padding: var(--space-1);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--line);
 }
 
 .summaryActions {
   width: 100%;
   margin-top: auto;
+  padding-top: var(--space-4);
   display: flex;
   flex-direction: column;
   gap: var(--space-3);
+}
+
+.emptyActions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  width: 100%;
+  max-width: 320px;
+  margin-top: var(--space-3);
 }

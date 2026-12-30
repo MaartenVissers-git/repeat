@@ -16,7 +16,7 @@ export function IntroView({ pack, itemId, onContinue }: { pack: Pack; itemId: st
         <h2 className={s.bigName}>{item.name}</h2>
       </div>
       {pack.map && (
-        <div className={s.mapArea} style={{ aspectRatio: `${pack.map.width} / ${pack.map.height}` }}>
+        <div className={s.mapArea} style={{ '--map-ratio': pack.map.height / pack.map.width } as React.CSSProperties}>
           <MapView
             map={pack.map}
             items={pack.items}

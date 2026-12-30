@@ -6,11 +6,10 @@ import { Icon, type IconName } from '../../components/ui/Icon'
 import { Card, Screen, Section } from '../../components/ui/Screen'
 import { ErrorState, Loading } from '../../components/StateViews'
 import type { CardKind, Pack } from '../../domain/pack'
-import { itemLevels, packStats, today } from '../../domain/progress'
-import { useProgressStore } from '../../store/progressStore'
 import { useSettingsStore } from '../../store/settingsStore'
-import { usePack, usePackCards } from '../packs/usePack'
-import { useNow } from '../../components/useNow'
+import { usePack } from '../packs/usePack'
+import { sessionLabel } from '../packs/sessionLabel'
+import { usePackProgress } from '../packs/usePackProgress'
 import s from './TopicScreen.module.css'
 
 export function TopicScreen() {
@@ -29,20 +28,12 @@ const KIND_ICON: Record<CardKind, IconName> = { mapToName: 'map', nameToMap: 'ta
 
 function Topic({ pack }: { pack: Pack }) {
   const { t } = useTranslation()
-  const progress = useProgressStore((st) => st.progress)
-  const { newPerDay, disabledKinds, toggleKind } = useSettingsStore()
-  const cards = usePackCards(pack)
-  const now = useNow()
-  const stats = packStats(cards, progress, now)
-  const levels = itemLevels(cards, progress)
-  const newLeft = Math.max(0, newPerDay - today(progress, now).newCards)
-  const newNow = Math.min(newLeft, stats.unseen)
+  const { disabledKinds, toggleKind } = useSettingsStore()
+  const { levels, items, stats, next } = usePackProgress(pack)
   const off = disabledKinds[pack.id] ?? []
   const base = `/onderwerp/${pack.id}`
 
-  let primary: { label: string; to: string } | null = null
-  if (stats.due > 0) primary = { label: t('topic.review', { count: stats.due }), to: `${base}/leren` }
-  else if (newNow > 0) primary = { label: t('topic.learnNew', { count: newNow }), to: `${base}/leren` }
+  const primary = sessionLabel(t, next)
 
   return (
     <Screen title={pack.shortTitle} start={<IconLink to="/" icon="back" label={t('common.back')} />}>
@@ -57,33 +48,20 @@ function Topic({ pack }: { pack: Pack }) {
               ariaLabel={t('topic.mapLabel', { title: pack.title })}
             />
           </div>
-          <div className={s.legend} aria-hidden="true">
-            <span>
-              <i className={s.dot} data-level="0" />
-              {t('topic.legendNew')}
-            </span>
-            <span>
-              <i className={s.dot} data-level="1" />
-              {t('topic.legendLearning')}
-            </span>
-            <span>
-              <i className={s.dot} data-level="2" />
-              {t('topic.legendKnown')}
-            </span>
-          </div>
         </Link>
       )}
 
+      {/* The counts are the map's legend: numbers and colours can't disagree. */}
       <div className={s.stats}>
-        <Stat value={stats.learned} label={t('topic.statLearned')} />
-        <Stat value={stats.learning} label={t('topic.statLearning')} />
-        <Stat value={stats.unseen} label={t('topic.statNew')} />
+        <Stat level={2} value={items.known} label={t('topic.statKnown')} />
+        <Stat level={1} value={items.learning} label={t('topic.statLearning')} />
+        <Stat level={0} value={items.fresh} label={t('topic.statNew')} />
       </div>
 
       <div className={s.actions}>
         {primary ? (
-          <ButtonLink to={primary.to} block icon="spark">
-            {primary.label}
+          <ButtonLink to={`${base}/leren`} block icon="spark">
+            {primary}
           </ButtonLink>
         ) : (
           <Card className={s.done}>
@@ -156,11 +134,14 @@ function Topic({ pack }: { pack: Pack }) {
   )
 }
 
-function Stat({ value, label }: { value: number; label: string }) {
+function Stat({ value, label, level }: { value: number; label: string; level: 0 | 1 | 2 }) {
   return (
     <div className={s.stat}>
       <strong>{value}</strong>
-      <span>{label}</span>
+      <span>
+        <i className={s.dot} data-level={level} aria-hidden="true" />
+        {label}
+      </span>
     </div>
   )
 }

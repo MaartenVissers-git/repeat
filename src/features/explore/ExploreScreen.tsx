@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useParams } from 'react-router'
 import { MapView } from '../../components/map/MapView'
-import { IconButton, IconLink } from '../../components/ui/Button'
+import { Button, IconButton, IconLink } from '../../components/ui/Button'
 import { Screen } from '../../components/ui/Screen'
 import { EmptyState, ErrorState, Loading } from '../../components/StateViews'
 import { normalize, type Pack } from '../../domain/pack'
@@ -97,7 +97,17 @@ function Explore({ pack }: { pack: Pack }) {
               enterKeyHint="search"
             />
           </label>
-          {groups.length === 0 && <EmptyState title={t('explore.noResults')} body={t('explore.noResultsBody', { query })} />}
+          {groups.length === 0 && (
+            <EmptyState
+              title={t('explore.noResults')}
+              body={t('explore.noResultsBody', { query })}
+              action={
+                <Button variant="secondary" onClick={() => setQuery('')}>
+                  {t('explore.clearSearch')}
+                </Button>
+              }
+            />
+          )}
           {groups.map(([group, items]) => (
             <section key={group}>
               {group && (
